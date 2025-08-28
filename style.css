@@ -1,0 +1,15 @@
+h2{
+    background-color: blue;
+
+}
+.titulos{
+    background-color: red;
+}
+
+.pagina{
+    text-align: center;
+    border: 6px solid;  
+    border-radius: 25px;
+    justify-content: center;
+}
+
